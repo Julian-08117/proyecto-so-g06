@@ -1,6 +1,8 @@
-CODIGO EL SPRINDT ND06-8DC5
-VM de consola (g06-consola)
-Se instalo debian con un particionado manual de /, swap, /home y /var. Disco de 25 GB y 2 CPU.
+-CODIGO EL SPRINDT ND06-8DC5-
+
+-VM de consola (g06-consola)-
+
+|Se instalo debian con un particionado manual de /, swap, /home y /var. Disco de 25 GB y 2 CPU.|
 
 | Partición | Tamaño | Por qué ?|
 |---|---|---|
@@ -10,12 +12,14 @@ Se instalo debian con un particionado manual de /, swap, /home y /var. Disco de 
 | `/home` | 6.8  | el sobrante por que realmente es mas e lo que se usa  |
 
 se instalaron las herramientas Make, rsync, curl, git y wget
-(las capturas en assets/imh/sprint1)
-Comandos: lsblk, df -h, cat /etc/fstab, make --version, rsync --version, curl --version, git --version, wget --version
-(las capturas en assets/imh/sprint1)
 
-INSTANTANEA g06-consola llamada intalacion-limpia
+|(las capturas en assets/imh/sprint1)|
+
+Comandos: lsblk, df -h, cat /etc/fstab, make --version, rsync --version, curl --version, git --version, wget --version
+|(las capturas en assets/imh/sprint1)|
+
+|INSTANTANEA g06-consola llamada intalacion-limpia|
 (la captura en assets/imh/sprint1)
 
 comando del codigo del sprint
-Comandos: echo "ND06-8DC5" > codigo_sprint1.txt, cat codigo_sprint1.txt y date
+|Comandos: echo "ND06-8DC5" > codigo_sprint1.txt, cat codigo_sprint1.txt y date|
