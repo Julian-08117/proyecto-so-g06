@@ -23,3 +23,62 @@ Comandos: lsblk, df -h, cat /etc/fstab, make --version, rsync --version, curl --
 
 comando del codigo del sprint
 |Comandos: echo "ND06-8DC5" > codigo_sprint1.txt, cat codigo_sprint1.txt y date|
+
+
+
+
+
+---
+
+## VM Gráfica (`g06-grafica`)
+
+Se instaló **openSUSE Leap** con entorno gráfico **KDE Plasma** y particionado manual:
+
+| Partición | Tamaño | ¿Por qué? |
+| :--- | :--- | :--- |
+| `/` | 20 GiB | Se asignó este tamaño para alojar el sistema operativo openSUSE Leap, el entorno gráfico KDE Plasma y las aplicaciones instaladas con margen para actualizaciones. |
+| `swap` | 2 GiB | Se definió este tamaño como memoria de respaldo para evitar bloqueos ante picos de consumo de RAM. |
+| `/home` | 5 GiB | Se separó esta partición para almacenar de forma independiente los archivos, configuraciones y scripts del usuario. |
+
+* **Particionado manual en el instalador:**  
+  ![Particiones gráfica](../assets/img/sprint1/particiones-grafica.png)
+
+### Evidencias y comandos (`g06-grafica`)
+
+* **Código del Sprint 1 (`ND06-8DC5`):**  
+  Comando usado: `echo "ND06-8DC5" > ~/codigo_sprint1.txt && cat ~/codigo_sprint1.txt && date`  
+  ![Código Sprint 1 gráfica](../assets/img/sprint1/codigo-sprint1-grafica.png)
+
+* **Verificación de discos y puntos de montaje:**  
+  Comandos usados: `date && lsblk && df -h` y `date && cat /etc/fstab`  
+  ![Discos gráfica](../assets/img/sprint1/lsblk-df-grafica.png)  
+  ![fstab gráfica](../assets/img/sprint1/fstab-grafica.png)
+
+* **Software instalado (2 navegadores: Firefox y Chromium; 2 editores: Kate y Nano):**  
+  Comando usado: `sudo zypper install -y chromium nano gedit` y `date && firefox --version && chromium --version && kate --version && nano --version`  
+  ![Software gráfica](../assets/img/sprint1/software-grafica.png)
+
+---
+
+## Red, Conectividad SSH e Instantáneas
+
+* **Configuración de red (`ip a`) en ambas máquinas virtuales:**  
+  Comando usado: `date && ip a`  
+  ![IP gráfica](../assets/img/sprint1/ip-grafica.png)  
+  ![IP consola](../assets/img/sprint1/ip-consola.png)
+
+* **Prueba de conectividad (`ping`) hacia `g06-consola`:**  
+  Comando usado: `date && ping -c 4 192.168.56.101`  
+  ![Ping hacia consola](../assets/img/sprint1/ping-grafica.png)
+
+* **Conexión SSH desde `g06-grafica` hacia `g06-consola`:**  
+  Comandos usados: `ssh julian@192.168.56.101` y `hostname && date`  
+  ![SSH hacia consola](../assets/img/sprint1/ssh-grafica.png)
+
+* **Instantáneas (`instalacion-limpia`) en VirtualBox:**  
+  ![Instantánea gráfica](../assets/img/sprint1/instantanea-grafica.png)  
+  ![Instantánea consola](../assets/img/sprint1/instantanea-consola.png)
+
+
+
+
