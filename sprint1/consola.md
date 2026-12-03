@@ -80,5 +80,7 @@ Se instaló **openSUSE Leap** con entorno gráfico **KDE Plasma** y particionado
   ![Instantánea consola](../assets/img/sprint1/instantanea-consola.png)
 
 
+Video YouTube:https://youtu.be/R5_XptM7IZY
+
 
 
