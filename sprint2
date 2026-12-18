@@ -1,0 +1,33 @@
+SPRINT 2 CODIGO DE SPRINT ND06-54KD
+-DOCKER, PROCESOS Y SCRIPT GRAFICO -
+DOCKER ENGINE 
+realize la instalacion del docker engine diguiendo claramente la guia oficial para debian
+https://docs.docker.com/engine/install/debian/
+*Comandos:*
+bash
+date && docker ps && docker version && docker run hello-world && docker info | grep "Docker Root Dir" && df -h /var/lib/docker
+-foker guarda todos sus datos en la particion /var puesto que fue la que se reservo para docker durantee la instalacion del sistema /var/lib/docker
+principalmente guarda registros y servicios en ejecucion -
+-docker equivale a ser administrador por que docker se ejecuta con permisos de root y al agregar un usuario a grupo docker lo que da permiso para comunicarse con el socket de Docker 
+(/var/run/docker.sock) crear y modificar sobre el sistema por eso se ve como un control total y por ende como un usuario administrador -
+
+*PROCESOS*
+*Comandos:*
+bash
+python3 zombi.py &
+date && ps -eo pid,ppid,stat,comm
+sleep 300 & date && ps aux | head -n 8 && pstree -p | head -n 10 && pgrep -a sleep
+nice -n 10 sleep 200 & renice -n 15 -p $(pgrep -n sleep) && cat /proc/meminfo | head -n 5 && pkill sleep
+htop
+![Estados R, S, T y Z](../assets/img/sprint2/sprint2-procesos-1-estados-zombi.png)
+![htop](../assets/img/sprint2/sprint2-procesos-2-htop.png)
+![nice, renice y /proc](../assets/img/sprint2/sprint2-procesos-3-nice-proc.png)
+![ps, pstree y pgrep](../assets/img/sprint2/sprint2-procesos-4-pstree-pgrep.png)
+-ejecute el programa zombi.py como tambien mire los procesos en tiempo real utilizando ps, htop, pstree y pgrep
+y prioridades de ejecución con nice y renice, ademas de que use pkill para finalizar -
+- en el archivo de ejecucion de zombi.py nos encontramos que el proceso hijo queda en z por que termino muy rapido y el padre no llama a wait()
+entonces hasta que el padre no recoja ese estado o termine permanecera en z -
+-diferencia entre nice y rinice : La diferencia  que nice se usa al iniciar el proceso, y renice cuando ya está corriendo. -
+
+-realmente se tuvieron problemas con los tiempos (el como los maneje ),con los implementos de trabajo -
+
