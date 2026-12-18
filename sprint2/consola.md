@@ -106,7 +106,7 @@ Evidencias (assets/img/sprint2/):
 
 Realmente se tuvieron problemas con los tiempos (el cómo los manejé),
 con los implementos de trabajo.
-
+(las imagenes de evidencias se encuentran en la carpeta assets/img/sprint2)
 ---
 
 **Video YouTube Julian y pablo :** https://youtu.be/QTN4FQU56lU?si=JPqdp_hYZjBvOFT6
