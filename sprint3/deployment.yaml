@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: despliegue-g06
+  labels:
+    app: app-g06
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: app-g06
+  template:
+    metadata:
+      labels:
+        app: app-g06
+    spec:
+      containers:
+      - name: contenedor-almalinux
+        image: juliandvd/proyecto-so-g06:1.0
+        imagePullPolicy: IfNotPresent
+        command: ["sleep", "infinity"]
