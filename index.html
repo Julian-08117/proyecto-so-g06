@@ -2,21 +2,100 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Proyecto SO - Grupo 06 (Julián David Ipia)</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 32px 18px;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.7rem; }
+    p { margin: 0; color: var(--muted); }
+    h2 { font-size: 1.1rem; margin: 24px 0 12px; color: var(--accent); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      transition: transform .15s ease, border-color .15s ease;
+    }
+    a.card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+    .title { font-weight: 700; display: block; margin-bottom: 4px; }
+    .sub { font-size: 0.9rem; color: var(--muted); }
+  </style>
 </head>
 <body>
-  <h1>proyecto-so-g06</h1>
-  <p>Entrega individual – Grupo 06 (Julián David Ipia).</p>
-  <ul>
-    <li><a href="./sprint1/">Sprint 1</a></li>
-    <li><a href="./sprint2/">Sprint 2</a></li>
-    <li><a href="./sprint3/">Sprint 3</a></li>
-    <li><a href="./plan/">Plan de trabajo</a></li>
-  </ul>
-  <h2>Videos de sustentación</h2>
-  <ul>
-    <li><a href="https://youtu.be/N8EJxThq8AM?si=312b_k5BFc2ptBs2">Sustentación Sprint 3</a></li>
-    <li><a href="https://youtu.be/gQ_UpY_6uuU?si=JU3zTl_csQ1KIky-">Sustentación final</a></li>
-  </ul>
+  <div class="wrap">
+    <header>
+      <h1>proyecto-so-g06</h1>
+      <p>Entrega individual – Grupo 06 (Julián David Ipia)</p>
+    </header>
+
+    <h2>Entregas y documentación</h2>
+    <div class="grid">
+      <a class="card" href="./sprint1/">
+        <span class="title">Sprint 1</span>
+        <span class="sub">Evidencias y montaje</span>
+      </a>
+      <a class="card" href="./sprint2/">
+        <span class="title">Sprint 2</span>
+        <span class="sub">Configuración y pruebas</span>
+      </a>
+      <a class="card" href="./sprint3/">
+        <span class="title">Sprint 3</span>
+        <span class="sub">Docker, Kubernetes y entrega</span>
+      </a>
+      <a class="card" href="./plan/">
+        <span class="title">Plan de trabajo</span>
+        <span class="sub">Cronograma y organización</span>
+      </a>
+    </div>
+
+    <h2>Videos de sustentación</h2>
+    <div class="grid">
+      <a class="card" href="https://youtu.be/N8EJxThq8AM?si=312b_k5BFc2ptBs2" target="_blank" rel="noopener">
+        <span class="title">Sustentación Sprint 3</span>
+        <span class="sub">Ver en YouTube ↗</span>
+      </a>
+      <a class="card" href="https://youtu.be/gQ_UpY_6uuU?si=JU3zT1_csQ1KIky-" target="_blank" rel="noopener">
+        <span class="title">Sustentación final</span>
+        <span class="sub">Ver en YouTube ↗</span>
+      </a>
+    </div>
+  </div>
 </body>
 </html>
